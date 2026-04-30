@@ -4,14 +4,9 @@ begin : 2026-04-30 01:13:07
 
 ---
 
-termux 向け、C program 置き場
-===========================
+## 1. Mandelbrot set graphics with Xaw
 
-termux で動く筈の C プログラムを置いておきます。
-
-## 1. Mandelbrot set graphics for termux
-
-Mandelbrot set graphics を termux にて表示するためのプログラムだよん。
+Mandelbrot set graphics を X Xaw にて表示するプログラムだよん。
 
 ### コンパイル
 
@@ -39,16 +34,11 @@ Mandelbrot set graphics を termux にて表示するためのプログラムだ
 - Burning ship fractal をやって初めて知ったのですが、虚数軸の表示方向が逆だったのですネ。上が負、下が正、という具合
 
 - 8色で表示するという手法は、V `example/gg/mandelbrot.v` を参考にしました。8色でも、iteration count の剰余で割り当てるとうまく表示できるのですネ
-  
-  
-  
+
+- 作っているのは Ubuntu 上ですが、MacBook Air M1 でも動きましたヨ (要 XQuartz)。termuxでも動くはずですが、まだ試しておりません。
 
 ### revision historica
 
 2026-04-30 first appearance
 
-
-
 いじょ
-
-
